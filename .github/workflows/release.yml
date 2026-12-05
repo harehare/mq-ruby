@@ -26,6 +26,8 @@ jobs:
           bundler-cache: true
 
       - uses: rubygems/release-gem@v1.4.0
+        with:
+          await-release: false
 
       - name: Create GitHub Release
         env:
